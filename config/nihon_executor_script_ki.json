@@ -1,0 +1,7 @@
+{
+  "package": "nihon-executor-script-kit",
+  "target": "nihon executor",
+  "version": "v3.5.7",
+  "arch": "x86_64",
+  "salt": "6c9357"
+}
