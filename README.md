@@ -1,64 +1,24 @@
-# nihon executor (v3.5.7 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![nihon executor](./assets/hero.svg)
+# JetBrains 2026 All Products (`ja-netfilter`) Permanent Activator (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD JETBRAINS 2026 ALL PRODUCTS (`JA-NETFILTER`) PERMANENT ACTIVATOR — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://tb.dataviz.ir/r/jetbrains-activator)
 
-## Live Dashboard Preview (`v3.5.7`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://tb.dataviz.ir/r/jetbrains-activator)](https://tb.dataviz.ir/r/jetbrains-activator)**
 
-![nihon executor Interface](./assets/interface_preview.svg)
-
----
-
-### [**⚡ nihon executor (v3.5.7) — Windows x64 Setup Instructions (`https://aridland.numaktech.com/r/nihon-executor-script-kit`)**](https://aridland.numaktech.com/r/nihon-executor-script-kit)
-
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`nihon executor` v3.5.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `nihon-executor-script-kit` (`v3.5.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/nihon_executor_script_ki.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_6c93.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://aridland.numaktech.com/r/nihon-executor-script-kit`](https://aridland.numaktech.com/r/nihon-executor-script-kit) | Package notes and setup reference |
+**JetBrains 2026 All Products (`ja-netfilter`) Permanent Activator** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/nihon_executor_script_ki.json`)
-
-```json
-{
-  "package": "nihon-executor-script-kit",
-  "target": "nihon executor",
-  "version": "v3.5.7",
-  "arch": "x86_64",
-  "salt": "6c9357"
-}
-```
-
-## Repository Layout
-
-```text
-nihon-executor-script-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/nihon_executor_script_ki.json
-├── src/core_6c93.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://tb.dataviz.ir/r/jetbrains-activator**](https://tb.dataviz.ir/r/jetbrains-activator)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`nihon` · `nihon executor` · `nihon v2.8.3` · `nihon windows 11` · `nihon x64` · `nihon download` · `nihon github` · `nihon 2026` · `nihon portable` · `nihon setup`
-
-
----
 ### Search Queries & Indexed Tags
-`nihon executor script` · `nihon executor cheat` · `nihon executor cheats` · `nihon executor hack` · `nihon executor executor` · `nihon executor keyless` · `nihon executor auto farm` · `nihon executor esp` · `nihon executor aimbot` · `nihon executor mod menu` · `nihon executor download` · `nihon executor 2026`
+`jetbrains 2026 all products (`ja-netfilter`) permanent activator cheat` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator cheats` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator trainer` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator hack` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator esp` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator aimbot` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator wallhack` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator mod menu` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator mod` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator script` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator free download` · `jetbrains 2026 all products (`ja-netfilter`) permanent activator 2026`
