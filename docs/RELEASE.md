@@ -1,4 +1,7 @@
-# nihon executor (v3.5.7) — Official Windows 10/11 (x64) Release Notes
+# nihon executor — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `nihon-executor-script-kit-v3.5.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD NIHON EXECUTOR (Windows 10/11 x64 Installer & Portable ZIP)**](https://aridland.numaktech.com/r/nihon-executor-script-kit)
+
+- **Official Download Portal:** [**https://aridland.numaktech.com/r/nihon-executor-script-kit**](https://aridland.numaktech.com/r/nihon-executor-script-kit)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** nihon executor script, nihon executor cheat, nihon executor cheats, nihon executor hack, nihon executor executor, nihon executor keyless, nihon executor auto farm, nihon executor esp, nihon executor aimbot, nihon executor mod menu, nihon executor download, nihon executor 2026
