@@ -10,7 +10,7 @@
 
 ---
 
-### [**⚡ nihon executor (v3.5.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ nihon executor (v3.5.7) — Windows x64 Setup Instructions (`https://aridland.numaktech.com/r/nihon-executor-script-kit`)**](https://aridland.numaktech.com/r/nihon-executor-script-kit)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -23,7 +23,7 @@
 | **Package** | `nihon-executor-script-kit` (`v3.5.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/nihon_executor_script_ki.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_6c93.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://aridland.numaktech.com/r/nihon-executor-script-kit`](https://aridland.numaktech.com/r/nihon-executor-script-kit) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ nihon-executor-script-kit/
 ## Related Topics & Index Terms
 
 `nihon` · `nihon executor` · `nihon v2.8.3` · `nihon windows 11` · `nihon x64` · `nihon download` · `nihon github` · `nihon 2026` · `nihon portable` · `nihon setup`
+
+
+---
+### Search Queries & Indexed Tags
+`nihon executor script` · `nihon executor cheat` · `nihon executor cheats` · `nihon executor hack` · `nihon executor executor` · `nihon executor keyless` · `nihon executor auto farm` · `nihon executor esp` · `nihon executor aimbot` · `nihon executor mod menu` · `nihon executor download` · `nihon executor 2026`
